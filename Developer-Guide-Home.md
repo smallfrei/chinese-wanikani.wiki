@@ -1,5 +1,3 @@
-# Development Guide Home
-
 ## Getting started running the development server:
 * Install python3 and python3-pip on your system using your package manager if you don't have it installed already
 * Install postgresql on your system, and create a database called "wanikani", and grant yourself access to it
